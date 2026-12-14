@@ -9,7 +9,7 @@ gcc -Wall -Wextra 01-basics/hello_world.c -o hello_world
 ./hello_world
 ```
 
-## Index (24 programs)
+## Index (25 programs)
 
 | Program | File |
 |---|---|
@@ -23,6 +23,7 @@ gcc -Wall -Wextra 01-basics/hello_world.c -o hello_world
 | [Factorial](02-conditions-loops/factorial.c) | `02-conditions-loops/factorial.c` |
 | [Multiplication Table](02-conditions-loops/multiplication_table.c) | `02-conditions-loops/multiplication_table.c` |
 | [Sum of First N Numbers](02-conditions-loops/sum_of_n_numbers.c) | `02-conditions-loops/sum_of_n_numbers.c` |
+| [Leap Year Check](02-conditions-loops/leap_year.c) | `02-conditions-loops/leap_year.c` |
 | [Prime Number Check](03-functions/prime_check.c) | `03-functions/prime_check.c` |
 | [Fibonacci Series](03-functions/fibonacci_series.c) | `03-functions/fibonacci_series.c` |
 | [GCD of Two Numbers](03-functions/gcd_of_two_numbers.c) | `03-functions/gcd_of_two_numbers.c` |
