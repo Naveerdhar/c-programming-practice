@@ -1,0 +1,15 @@
+name: C programs CI
+on: [push, pull_request]
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile every program with warnings as errors
+        run: |
+          fail=0
+          for f in $(find . -name '*.c' | sort); do
+            echo "Compiling $f"
+            gcc -Wall -Wextra -Werror -std=c11 -o /tmp/prog "$f" || fail=1
+          done
+          exit $fail
